@@ -1,6 +1,6 @@
 ## Hi, I'm Abdullah Al Nafiz 👋
 
-**Aspiring Data Analyst** · Final-year **BBA (MIS)** student at **BRAC University** · Learning **AI Driven Data Analytics** at [Ostad](https://ostad.app)
+**Aspiring Data Analyst** · Final-year **BBA (MIS)** student at **BRAC University** · 
 
 I turn business data into clear answers using Excel, SQL and Power BI, and I'm learning Python next.
 
