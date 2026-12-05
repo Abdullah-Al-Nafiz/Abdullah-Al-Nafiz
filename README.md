@@ -1,6 +1,6 @@
 ## Hi, I'm Abdullah Al Nafiz 👋
 
-**Aspiring Data Analyst** · Final-year BBA(Bachelors of Business Adminstration) Student at BRAC UNIVERSITY, majoring in MIS(Management Information Systems)  · 
+**Beginner at data analysis** · Final-year BBA(Bachelors of Business Adminstration) Student at BRAC UNIVERSITY, majoring in MIS(Management Information Systems)  · 
 
 I turn business data into clear answers using Excel, SQL and Power BI, Python. I Have strong interests in becoming an data engineer and will soon pursue that in the future. But in order to be a good engineer one must be good at analytics.
 
